@@ -1,0 +1,16 @@
+# Build output
+*.exe
+*.pdb
+bin/
+obj/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vs/
+.vscode/
+
+# don't accidentally commit the actual payload binary
+ps4debug-ng/*.bin
